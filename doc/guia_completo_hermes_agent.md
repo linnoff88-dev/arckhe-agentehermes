@@ -694,7 +694,7 @@ Quando um processo ficar bom:
 
 Quando uma informação for temporária:
 
-> “Não salve isso na memória. É válido só para esta tarefa.”
+> “Não salve isso na memória. é válido só para esta tarefa.”
 
 Esse cuidado impede que a memória fique poluída ou ultrapassada.
 

@@ -74,7 +74,7 @@
             <span class="font-bold text-lg hidden sm:inline">Agente Hermes</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://linnoff88-dev.github.io" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHé AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -168,12 +168,12 @@
           <button onclick="toggleTopic(this)" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
             <span class="text-lg">👤</span>
-            <div><span class="font-medium">USER.md (~500 tokens)</span><span class="text-neutral-500 text-sm ml-2">- Quem é VOCÊ, limite 1.375 chars</span></div>
+            <div><span class="font-medium">USER.md (~500 tokens)</span><span class="text-neutral-500 text-sm ml-2">- Quem é VOCê, limite 1.375 chars</span></div>
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Arquivo com o seu perfil: nome, papel, preferências, estilo de comunicação, idiomas, contextos relevantes. Limite rígido de <strong>1.375 caracteres</strong> (~500 tokens).</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o que faz o agente parar de te tratar como estranho a cada sessão. Sem USER.md útil, você repete contexto sempre.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o que faz o agente parar de te tratar como estranho a cada sessão. Sem USER.md útil, você repete contexto sempre.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Foco em fatos estáveis (não em status atual). Bom: "Falo PT-BR, prefiro respostas curtas, programo em Python." Ruim: "Estou trabalhando no projeto X agora."</p></div>
             </div>
           </div>
@@ -187,7 +187,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Notas pessoais do agente sobre o ambiente: paths importantes, fatos aprendidos, decisões fechadas, atalhos. Limite rígido de <strong>2.200 caracteres</strong> (~800 tokens).</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a memória "de trabalho" do agente. Sem ela, ele redescobre o ambiente toda vez (onde fica o repo X, qual o stack Y, como você prefere commits).</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a memória "de trabalho" do agente. Sem ela, ele redescobre o ambiente toda vez (onde fica o repo X, qual o stack Y, como você prefere commits).</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Limite apertado obriga a consolidar. Quando enche, o próprio agente reescreve entradas mais antigas pra abrir espaço. Foco em conhecimento durável, não em tarefas.</p></div>
             </div>
           </div>
@@ -215,7 +215,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cada sessão é gravada em SQLite (<code class="text-purple-400">~/.hermes/state.db</code>) com índice full-text (FTS5). A tool <code class="text-purple-400">session_search</code> permite achar conversas antigas por palavra-chave.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a "memória longa". Quando algo não cabe em MEMORY.md mas você sabe que falou disso, peça pro agente buscar no histórico de sessões.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a "memória longa". Quando algo não cabe em MEMORY.md mas você sabe que falou disso, peça pro agente buscar no histórico de sessões.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Memória ≠ histórico. MEMORY.md é o que está sempre carregado; SQLite é o arquivo morto pesquisável sob demanda. Backup do <code class="text-purple-400">state.db</code> = backup da história toda.</p></div>
             </div>
           </div>
@@ -228,7 +228,7 @@
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Memória NÃO é cofre de senhas. NÃO é to-do list. NÃO é status atual. Salvar tipo errado polui o snapshot e desperdiça os 1.375/2.200 chars de orçamento.</p></div>
+              <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Memória NãO é cofre de senhas. NãO é to-do list. NãO é status atual. Salvar tipo errado polui o snapshot e desperdiça os 1.375/2.200 chars de orçamento.</p></div>
               <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Memória mal usada vira ruído que prejudica o raciocínio. Secret salvo lá pode vazar em logs ou prompts de modelos remotos.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Secrets vão em <code class="text-purple-400">~/.hermes/.env</code>. Tarefas temporárias ficam na conversa. Status atual é volátil. Memória = conhecimento durável que vai te servir em sessões futuras.</p></div>
             </div>
@@ -259,7 +259,7 @@
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Skill é um arquivo SKILL.md com YAML front matter no topo e instruções abaixo. Diz ao agente "quando usar isto", "como executar passo-a-passo", "armadilhas", "como verificar".</p></div>
               <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Skill transforma "instrução repetida toda sessão" em "procedimento documentado uma vez". Cada tarefa que você fez 3 vezes vira candidata a skill.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Skill ≠ código. É linguagem natural estruturada. O modelo lê e segue. Padrão aberto: agentskills.io/specification.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Skill ≠ código. é linguagem natural estruturada. O modelo lê e segue. Padrão aberto: agentskills.io/specification.</p></div>
             </div>
           </div>
         </div>
@@ -272,7 +272,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cabeçalho YAML com campos: <code class="text-purple-400">name</code>, <code class="text-purple-400">description</code>, <code class="text-purple-400">version</code>, <code class="text-purple-400">platforms</code> (opcional), e <code class="text-purple-400">metadata.hermes</code> com tags, category, fallback_for_toolsets, requires_toolsets, config.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o que aparece no <code class="text-purple-400">skills_list()</code>. Description ruim = skill nunca chamada. Tags e category ajudam a filtrar e ativar condicionalmente.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o que aparece no <code class="text-purple-400">skills_list()</code>. Description ruim = skill nunca chamada. Tags e category ajudam a filtrar e ativar condicionalmente.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">platforms restringe a OS (macos, linux). fallback_for_toolsets ativa quando outro toolset falha. requires_toolsets ativa só quando tem o toolset disponível. config gera prompts no setup.</p></div>
             </div>
           </div>
@@ -286,7 +286,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Quatro seções: <strong>When to Use</strong> (gatilhos), <strong>Procedure</strong> (passos), <strong>Pitfalls</strong> (armadilhas conhecidas), <strong>Verification</strong> (como saber que deu certo).</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o esqueleto que o modelo espera. Skill sem "When to Use" é chamada errada. Sem "Verification" é dada como sucesso quando falhou.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o esqueleto que o modelo espera. Skill sem "When to Use" é chamada errada. Sem "Verification" é dada como sucesso quando falhou.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Procedure deve ser numerado e direto. Pitfalls vem da experiência: o que já quebrou antes e como contornou. Verification é teste curto de saída esperada.</p></div>
             </div>
           </div>
@@ -345,7 +345,7 @@
       <div class="p-6 border-b border-dark-600">
         <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.3</span><span class="text-xs text-neutral-500">~25 min</span></div>
         <h3 class="text-2xl font-bold mb-2">👻 Soul: identidade do agente</h3>
-        <p class="text-neutral-400 text-sm">SOUL.md ocupa o slot #1 do system prompt. É a identidade — quem o agente é, como fala, no que acredita. Diferente de USER.md.</p>
+        <p class="text-neutral-400 text-sm">SOUL.md ocupa o slot #1 do system prompt. é a identidade — quem o agente é, como fala, no que acredita. Diferente de USER.md.</p>
       </div>
       <div class="divide-y divide-dark-600">
         <div class="topic-item">
@@ -356,9 +356,9 @@
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">SOUL.md é o primeiro bloco do system prompt — antes de memória, antes de skills. É a base da identidade que o modelo lê pra qualquer interação.</p></div>
+              <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">SOUL.md é o primeiro bloco do system prompt — antes de memória, antes de skills. é a base da identidade que o modelo lê pra qualquer interação.</p></div>
               <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Posição importa. Coisa no slot #1 tem mais peso na decisão do modelo. Tom errado lá ecoa em tudo. Tom certo lá molda toda a conversa.</p></div>
-              <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sempre carregado (não condicional). É a única peça desse trio (SOUL/USER/MEMORY) que NÃO tem limite rígido documentado, mas mantenha conciso pra economizar tokens.</p></div>
+              <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sempre carregado (não condicional). é a única peça desse trio (SOUL/USER/MEMORY) que NãO tem limite rígido documentado, mas mantenha conciso pra economizar tokens.</p></div>
             </div>
           </div>
         </div>
@@ -385,7 +385,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Bom SOUL.md cobre: <strong>tom</strong> (formal, descontraído, direto), <strong>personalidade</strong> (quem é o agente), <strong>princípios</strong> (o que sempre/nunca faz), <strong>regras de comunicação</strong> (idioma, comprimento, emojis).</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a diferença entre "ChatGPT padrão" e "agente que parece COM você". Quanto mais específico, mais característico fica.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a diferença entre "ChatGPT padrão" e "agente que parece COM você". Quanto mais específico, mais característico fica.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Evite contradições internas. "Seja sucinto" + "explique cada decisão em detalhe" briga. Soul deve ser coerente como personagem.</p></div>
             </div>
           </div>
@@ -422,7 +422,7 @@
           <button onclick="toggleTopic(this)" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
             <span class="text-lg">⚖️</span>
-            <div><span class="font-medium">Soul vs USER.md</span><span class="text-neutral-500 text-sm ml-2">- Quem ELE é vs quem VOCÊ é</span></div>
+            <div><span class="font-medium">Soul vs USER.md</span><span class="text-neutral-500 text-sm ml-2">- Quem ELE é vs quem VOCê é</span></div>
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
@@ -456,7 +456,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cron = job agendado. A cada disparo o gateway scheduler abre uma <strong>sessão fresh</strong> de AIAgent — sem histórico de conversa anterior, mas com SOUL.md, USER.md e MEMORY.md carregados.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o que faz o agente ser realmente útil 24/7. Você dorme, ele trabalha. Acorda com resumo no Telegram.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o que faz o agente ser realmente útil 24/7. Você dorme, ele trabalha. Acorda com resumo no Telegram.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sessão fresh = prompt deve ser <strong>auto-contido</strong>. "Continua o que estava fazendo" não funciona — não há contexto. Bom: "Audite PRs abertos no repo X e poste resumo no Telegram."</p></div>
             </div>
           </div>
@@ -470,7 +470,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Comandos no chat criam crons sem CLI: <code class="text-purple-400">/cron add 30m "..."</code>, <code class="text-purple-400">/cron add "every 2h" "..."</code>, <code class="text-purple-400">/cron add "every 1h" "..." --skill blogwatcher</code>.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o jeito mais rápido de criar cron — direto do Telegram. Não precisa SSH no servidor.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o jeito mais rápido de criar cron — direto do Telegram. Não precisa SSH no servidor.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Aceita expressões naturais ("every 2h", "every 1d at 09:00") e durações ("30m", "1h", "2d"). Múltiplas skills com <code class="text-purple-400">--skill A --skill B</code>.</p></div>
             </div>
           </div>
@@ -569,7 +569,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Você pede tarefa → ele executa → você corrige se errado → o aprendizado é persistido em memória ou skill → próxima sessão usa isso.</p></div>
-              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a regra do jogo. Sem o passo 4 (persistência), você vai corrigir os mesmos erros sempre. Tudo o que evolui o agente passa por esse ciclo.</p></div>
+              <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a regra do jogo. Sem o passo 4 (persistência), você vai corrigir os mesmos erros sempre. Tudo o que evolui o agente passa por esse ciclo.</p></div>
               <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Frases de gatilho: "salva isso na memória", "vira skill", "atualiza seu soul", "lembra disso pra próxima". Sem elas, o aprendizado some no fim da sessão.</p></div>
             </div>
           </div>

@@ -74,7 +74,7 @@
             <span class="font-bold text-lg hidden sm:inline">Agente Hermes</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://linnoff88-dev.github.io" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHé AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
@@ -168,7 +168,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Comando que escreve a variável diretamente em <code class="text-amber-400">/root/.hermes/.env</code> (dentro do container) sem passar pelo histórico de chat nem pelos logs.</p></div>
-              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o caminho seguro. O CLI lê o valor por stdin, persiste no .env e confirma sem ecoar. Funciona em laptop, VPS e Docker.</p></div>
+              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o caminho seguro. O CLI lê o valor por stdin, persiste no .env e confirma sem ecoar. Funciona em laptop, VPS e Docker.</p></div>
               <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Exemplos: <code class="text-amber-400">hermes config set TELEGRAM_TOKEN xxx</code>, <code class="text-amber-400">hermes config set OPENROUTER_API_KEY xxx</code>. Quando rodando em Docker, exec no container antes: <code class="text-amber-400">docker exec -it hermes hermes config set ...</code>.</p></div>
             </div>
           </div>
@@ -182,7 +182,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Em Docker, o .env da raiz do projeto no host não chega ao processo. O Hermes lê o .env de <code class="text-amber-400">/root/.hermes/.env</code> dentro do container (volume montado em <code class="text-amber-400">~/.hermes</code> no host).</p></div>
-              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a confusão #1 da comunidade. Você edita o .env "errado", reinicia, nada muda, acha que é bug do Hermes — é só caminho equivocado.</p></div>
+              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a confusão #1 da comunidade. Você edita o .env "errado", reinicia, nada muda, acha que é bug do Hermes — é só caminho equivocado.</p></div>
               <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Confira com <code class="text-amber-400">docker exec -it hermes env | grep TELEGRAM</code>. Se a var não aparece, o volume não está montando direito ou o nome está errado. Logs de erro: <code class="text-amber-400">~/.hermes/logs/errors.log</code>.</p></div>
             </div>
           </div>
@@ -281,7 +281,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Uncomplicated Firewall — wrapper amigável de iptables. Em quatro linhas você fecha a VPS para o mundo: <code class="text-amber-400">ufw default deny</code>, <code class="text-amber-400">ufw allow 22</code>, <code class="text-amber-400">ufw allow 443</code>, <code class="text-amber-400">ufw enable</code>.</p></div>
-              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o controle mais granular que você tem do lado da VM. Fecha tráfego que chegou através do firewall do provedor (ex: outro container vizinho).</p></div>
+              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é o controle mais granular que você tem do lado da VM. Fecha tráfego que chegou através do firewall do provedor (ex: outro container vizinho).</p></div>
               <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sempre <code class="text-amber-400">ufw allow 22</code> antes de <code class="text-amber-400">ufw enable</code> — sob pena de se trancar fora. Verifique com <code class="text-amber-400">ufw status verbose</code>.</p></div>
             </div>
           </div>
@@ -521,7 +521,7 @@
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Quando algo deu errado (token vazou, cron consumiu loop infinito, comando destrutivo aprovou sem revisar), peça ao agente: "Salva isso na MEMORY.md como lição".</p></div>
-              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a forma mais barata de fazer pós-mortem. Próxima sessão começa lembrando. Reduz reincidência. Vira aprendizado persistente.</p></div>
+              <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">é a forma mais barata de fazer pós-mortem. Próxima sessão começa lembrando. Reduz reincidência. Vira aprendizado persistente.</p></div>
               <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Padrão de entrada: data + sintoma + causa-raiz + ação de correção. Limite ~800 tokens — entradas antigas saem quando memória enche, mas o padrão persiste.</p></div>
             </div>
           </div>
